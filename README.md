@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -595,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -720,6 +722,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0867-transpose-matrix) |
 | [3360-stone-removal-game](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Primality Test
 |  |
 | ------- |
