@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2256-minimum-average-difference](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2256-minimum-average-difference) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2643-row-with-maximum-ones) |
 | [3046-split-the-array](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/3046-split-the-array) |
@@ -646,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2256-minimum-average-difference](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/2256-minimum-average-difference) |
 ## DP on Trees
 |  |
 | ------- |
