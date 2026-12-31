@@ -787,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1791-find-center-of-star-graph](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/1791-find-center-of-star-graph) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
