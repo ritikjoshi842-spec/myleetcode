@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0198-house-robber](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0238-product-of-array-except-self) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0410-split-array-largest-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ritikjoshi842-spec/myleetcode/tree/master/0871-minimum-number-of-refueling-stops) |
